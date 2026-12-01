@@ -5,3 +5,4 @@ This workflow was developed to support reproducible analyses of cancer single-ce
 
 <img width="965" height="625" alt="Screenshot 2026-07-30 at 20 32 06" src="https://github.com/user-attachments/assets/7dae3dcf-5cf7-405d-b82d-f25cfadf9f72" />
 
+[![DOI](https://zenodo.org/badge/github/1312256202.svg)](https://doi.org/10.5281/zenodo.23775544)
